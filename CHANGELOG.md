@@ -1,5 +1,19 @@
 # Release Notes / 版本说明
 
+## v1.0.3 — 2026-11-30
+
+- 新增 Apple Silicon 安装包，支持 macOS 14 及以上版本。
+- 3D 手部视图支持平移，修正拇指和食指的触觉点位置。
+- 修复部分关节反馈解析问题，改进运动视图和触觉面板的滚动行为。
+
+Added macOS packages for Apple Silicon (macOS 14+), panning in the 3D hand view, and corrected thumb and index finger tactile point positions. Fixed a joint feedback parsing issue and improved scrolling in the motion view and tactile panel.
+
+[安装包、校验文件及完整发布说明 / Packages, checksums, and release notes](https://github.com/AgibotTech/agilink_omniglove_toolbox/releases/tag/v1.0.3)
+
+## v1.0.2 — 2026-11-12
+
+[版本说明 / Release notes](https://github.com/AgibotTech/agilink_omniglove_toolbox/releases/tag/v1.0.2)
+
 ## v1.0.1 — 2026-11-09
 
 - 优化 Ultra / Lite 遥操作兼容性与连接诊断。
