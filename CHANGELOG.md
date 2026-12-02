@@ -1,5 +1,13 @@
 # Release Notes / 版本说明
 
+## v1.0.4 — 2026-12-02
+
+- 修正三维手部模型中拇指中段的触觉点映射。
+
+Corrected the tactile point mapping on the middle segment of the thumb in the 3D hand model.
+
+[安装包、校验文件及完整发布说明 / Packages, checksums, and release notes](https://github.com/AgibotTech/agilink_omniglove_toolbox/releases/tag/v1.0.4)
+
 ## v1.0.3 — 2026-11-30
 
 - 新增 Apple Silicon 安装包，支持 macOS 14 及以上版本。
