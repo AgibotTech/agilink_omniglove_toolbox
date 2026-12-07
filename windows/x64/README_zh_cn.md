@@ -4,31 +4,31 @@
 
 适用于 Windows x64。安装包包含 Qt、SDK、VC++ 运行库及仿真运行环境；设备驱动和 OpenGL 图形驱动需按硬件配置。
 
-从 [v1.0.3 Release](https://github.com/AgibotTech/agilink_omniglove_toolbox/releases/tag/v1.0.3) 下载所选安装包及同名 `.sha256` 文件。
+从 [最新版本](https://github.com/AgibotTech/agilink_omniglove_toolbox/releases/latest) 下载所选安装包及同名 `.sha256` 文件。 将示例中的 `X.Y.Z` 替换为下载的版本号。
 
 ## 校验文件
 
 在下载目录用 PowerShell 校验安装程序：
 
 ```powershell
-$package = 'omniglove-toolbox-1.0.3-windows-x86_64-setup.exe'
+$package = 'omniglove-toolbox-X.Y.Z-windows-x86_64-setup.exe'
 $expected = ((Get-Content -LiteralPath ($package + '.sha256') -Raw).Trim() -split '\s+')[0]
 $actual = (Get-FileHash -LiteralPath $package -Algorithm SHA256).Hash
 if ($actual -ine $expected) { throw 'SHA-256 校验失败' }
 'SHA-256 校验通过'
 ```
 
-校验 ZIP 时将 `$package` 改为 `omniglove-toolbox-1.0.3-windows-x86_64.zip`。
+校验 ZIP 时将 `$package` 改为 `omniglove-toolbox-X.Y.Z-windows-x86_64.zip`。
 
 ## 安装程序
 
-双击 `omniglove-toolbox-1.0.3-windows-x86_64-setup.exe`，选择中文或英文并完成管理员认证。默认安装到 `Program Files\OmniGlove Toolbox`，安装后从开始菜单启动。
+双击 `omniglove-toolbox-X.Y.Z-windows-x86_64-setup.exe`，选择中文或英文并完成管理员认证。默认安装到 `Program Files\OmniGlove Toolbox`，安装后从开始菜单启动。
 
 已有安装会提示升级、同版重装或降级；更新前先退出程序。未知非空目录或用户文件冲突会阻止覆盖，历史便携包缺少清单时请选择新的空目录。
 
 ## ZIP 便携包
 
-完整解压 `omniglove-toolbox-1.0.3-windows-x86_64.zip`，双击包根目录的 `OmniGloveToolbox.exe`。保留所有 DLL、`plugins`、`qml` 和 `share` 目录。
+完整解压 `omniglove-toolbox-X.Y.Z-windows-x86_64.zip`，双击包根目录的 `OmniGloveToolbox.exe`。保留所有 DLL、`plugins`、`qml` 和 `share` 目录。
 
 ## 手套驱动与数据
 
