@@ -10,7 +10,7 @@ Get the installation package and its SHA-256 checksum from **Assets** on the [la
 
 - Ubuntu 22.04 / 24.04 x86_64 with glibc 2.35 or later. [Installation guide](linux/x64/README.md)
 - Windows x64. [Installation guide](windows/x64/README.md)
-- macOS 14 or later on Apple Silicon. Physical OmniHand teleoperation requires Linux or Windows.
+- macOS 14 or later on Apple Silicon. Supports OmniHand teleoperation with compatible hardware.
 
 The packages include the Qt/QML, OmniGlove, OmniHand, and MuJoCo runtimes. Connect devices using the drivers for your platform.
 
@@ -20,7 +20,7 @@ The packages include the Qt/QML, OmniGlove, OmniHand, and MuJoCo runtimes. Conne
 - View tactile maps, POST hand models, POST/POSE magnetic interference comparison, and fingertip trajectories.
 - Calibrate each hand and write the selected calibration to the glove.
 - Record and replay synchronized data as .ogrecord, with optional BVH export.
-- Teleoperate OmniHand 2025 (O10), Ultra T1.3, Ultra T1.5, and Lite. Record and replay glove inputs as .ogteleop.
+- Teleoperate OmniHand 2025 (O10), Ultra (T1.5 configuration), and Lite. Record and replay glove inputs as .ogteleop.
 - Validate and update device firmware using BIN/HEX files.
 
 ## Documentation

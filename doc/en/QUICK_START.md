@@ -42,7 +42,7 @@ Use **Open recording** for offline playback, pause and seek. Tactile, model and 
 
 ## 5. Teleoperation
 
-Open **Teleoperation**, select OmniHand 2025 (O10), OmniHand 3 Ultra (T1.3 / T1.5) or OmniHand 3 Lite, and choose left, right or both hands.
+Open **Teleoperation**, select OmniHand 2025 (O10), OmniHand 3 Ultra (T1.5 configuration) or OmniHand 3 Lite, and choose left, right or both hands.
 
 - **Simulation**: connect the matching gloves and click **Start teleoperation** to open MuJoCo. No robot or separate Python installation is needed. Stopping teleoperation closes the simulation window.
 - **Live device**: select the physical connection and enter the device ID, CAN channel, network or serial settings. Match each glove to the corresponding robot hand. Use separate CAN adapter channels/adapters or serial ports; a shared SocketCAN interface needs different device IDs. For first use, lower the joint speed limit in advanced settings.

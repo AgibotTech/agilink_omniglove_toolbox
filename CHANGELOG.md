@@ -1,5 +1,15 @@
 # Release Notes / 版本说明
 
+## v1.0.5 — 2026-12-11
+
+- 新增带触觉点的三维手部皮肤模型，改进 POST / POSE 抗磁对比。
+- macOS Apple Silicon 新增 OmniHand 实机遥操作，Ultra 遥操作使用 T1.5 配置。
+- 六动作个人标定更新为全关节拟合。
+
+Added a skinned 3D hand model with tactile points, improved POST / POSE comparison, and enabled physical OmniHand teleoperation on Apple Silicon. Ultra teleoperation uses the T1.5 configuration. Six-motion personal calibration now uses full-joint fitting.
+
+[安装包、校验文件及完整发布说明 / Packages, checksums, and release notes](https://github.com/AgibotTech/agilink_omniglove_toolbox/releases/tag/v1.0.5)
+
 ## v1.0.4 — 2026-12-02
 
 - 修正三维手部模型中拇指中段的触觉点映射。
