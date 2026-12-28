@@ -10,7 +10,7 @@ OmniGlove Toolbox 是用于连接 OmniGlove 手套、查看触觉与运动数据
 
 - Ubuntu 22.04 / 24.04 x86_64，glibc 2.35 或更高版本。[安装指南](linux/x64/README_zh_cn.md)
 - Windows x64。[安装指南](windows/x64/README_zh_cn.md)
-- macOS 14 或更高版本，适用于 Apple Silicon。支持使用兼容硬件进行 OmniHand 实机遥操作。
+- macOS 14 或更高版本，适用于 Apple Silicon。[安装指南](macos/arm64/README_zh_cn.md)
 
 安装包包含 Qt/QML、OmniGlove、OmniHand 和 MuJoCo 仿真运行环境。连接设备时请使用平台对应的驱动。
 

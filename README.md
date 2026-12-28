@@ -10,7 +10,7 @@ Get the installation package and its SHA-256 checksum from **Assets** on the [la
 
 - Ubuntu 22.04 / 24.04 x86_64 with glibc 2.35 or later. [Installation guide](linux/x64/README.md)
 - Windows x64. [Installation guide](windows/x64/README.md)
-- macOS 14 or later on Apple Silicon. Supports OmniHand teleoperation with compatible hardware.
+- macOS 14 or later on Apple Silicon. [Installation guide](macos/arm64/README.md)
 
 The packages include the Qt/QML, OmniGlove, OmniHand, and MuJoCo runtimes. Connect devices using the drivers for your platform.
 
