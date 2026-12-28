@@ -10,9 +10,19 @@ OmniGlove Toolbox 是用于连接 OmniGlove 手套、查看触觉与运动数据
 
 - Ubuntu 22.04 / 24.04 x86_64，glibc 2.35 或更高版本。[安装指南](linux/x64/README_zh_cn.md)
 - Windows x64。[安装指南](windows/x64/README_zh_cn.md)
-- macOS 14 或更高版本，适用于 Apple Silicon。支持使用兼容硬件进行 OmniHand 实机遥操作。
+- macOS 14 或更高版本，适用于 Apple Silicon。[安装指南](#macos-安装)
 
 安装包包含 Qt/QML、OmniGlove、OmniHand 和 MuJoCo 仿真运行环境。连接设备时请使用平台对应的驱动。
+
+## macOS 安装
+
+适用于搭载 Apple 芯片且运行 macOS 14 或更高版本的 Mac。从[最新版本](https://github.com/AgibotTech/agilink_omniglove_toolbox/releases/latest)下载 `.dmg` 或 `.zip`，以及同名的 `.sha256` 校验文件。
+
+```sh
+shasum -a 256 -c omniglove-toolbox-X.Y.Z-macos-arm64.dmg.sha256
+```
+
+将 `X.Y.Z` 换成下载的版本号。ZIP 使用对应的 `.zip.sha256`。打开 DMG 后，将 `OmniGlove Toolbox.app` 拖到「应用程序」。使用 ZIP 时先完整解压，再将应用移到「应用程序」。安装包包含应用和仿真所需的运行库。实机遥操作需使用兼容硬件，并按适配器要求安装驱动。
 
 ## 主要功能
 
